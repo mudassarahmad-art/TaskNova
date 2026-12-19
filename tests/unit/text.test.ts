@@ -114,11 +114,11 @@ describe("Text cleaner", () => {
 
   it("converts text to uppercase", () => {
     expect(
-      cleanText("TaskNova", {
+      cleanText("Solvium", {
         ...defaultCleanerOptions,
         letterCase: "upper"
       })
-    ).toBe("TASKNOVA");
+    ).toBe("SOLVIUM");
   });
 
   it("converts basic title case", () => {

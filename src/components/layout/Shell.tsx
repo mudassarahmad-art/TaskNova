@@ -63,7 +63,7 @@ export default function Shell() {
           <Link
             className="brand"
             to="/"
-            aria-label="TaskNova home"
+            aria-label="Solvium home"
           >
             <img
               src="/favicon.svg"
@@ -142,7 +142,7 @@ export default function Shell() {
                 height="32"
                 alt=""
               />
-              TaskNova
+              Solvium
             </Link>
 
             <p>

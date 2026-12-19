@@ -10,7 +10,7 @@ import type { ReactNode } from "react";
 import { getTool } from "../data/tools";
 import type { ToolId } from "../data/tools";
 
-const STORAGE_KEY = "tasknova.workspace.v1";
+const STORAGE_KEY = "solvium.workspace.v1";
 
 interface WorkspaceState {
   favorites: ToolId[];

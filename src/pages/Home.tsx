@@ -63,7 +63,7 @@ export default function Home() {
         >
           <div className="eyebrow">
             <Sparkles size={16} />
-            YOUR DIGITAL WORKSPACE
+            THE ELEMENT OF PRODUCTIVITY
           </div>
 
           <h1>
@@ -89,7 +89,7 @@ export default function Home() {
 
               <input
                 type="search"
-                aria-label="Search TaskNova tools"
+                aria-label="Search Solvium tools"
                 value={query}
                 placeholder="What do you need to do?"
                 onChange={event => setQuery(event.target.value)}
@@ -244,7 +244,7 @@ export default function Home() {
 
           <p>
             The current tools process information locally in
-            your browser. TaskNova does not need your document
+            your browser. Solvium does not need your document
             contents to remember your favorite tools.
           </p>
 

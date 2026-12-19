@@ -1,46 +1,151 @@
 <svg
   xmlns="http://www.w3.org/2000/svg"
-  viewBox="0 0 64 64"
+  viewBox="0 0 100 100"
+  fill="none"
 >
   <defs>
-    <linearGradient id="nova" x2="1" y2="1">
-      <stop stop-color="#55e5ff"/>
-      <stop offset=".5" stop-color="#9b83ff"/>
-      <stop offset="1" stop-color="#ce8dff"/>
+    <linearGradient
+      id="base"
+      x1="5"
+      y1="5"
+      x2="95"
+      y2="95"
+      gradientUnits="userSpaceOnUse"
+    >
+      <stop stop-color="#221D48"/>
+      <stop offset="1" stop-color="#090E22"/>
     </linearGradient>
+
+    <linearGradient
+      id="energy"
+      x1="15"
+      y1="20"
+      x2="85"
+      y2="80"
+      gradientUnits="userSpaceOnUse"
+    >
+      <stop stop-color="#D8C7FF"/>
+      <stop offset=".45" stop-color="#A17BFF"/>
+      <stop offset="1" stop-color="#48E5FF"/>
+    </linearGradient>
+
+    <linearGradient
+      id="orbit"
+      x1="8"
+      y1="82"
+      x2="93"
+      y2="20"
+      gradientUnits="userSpaceOnUse"
+    >
+      <stop stop-color="#7147E8"/>
+      <stop offset=".5" stop-color="#AD8CFF"/>
+      <stop offset="1" stop-color="#50E8FF"/>
+    </linearGradient>
+
+    <radialGradient id="ambient">
+      <stop stop-color="#875BFF" stop-opacity=".25"/>
+      <stop offset="1" stop-color="#875BFF" stop-opacity="0"/>
+    </radialGradient>
   </defs>
 
+  <!-- Element tile -->
+
   <rect
-    width="64"
-    height="64"
-    rx="17"
-    fill="#10152c"
+    x="3"
+    y="3"
+    width="94"
+    height="94"
+    rx="25"
+    fill="url(#base)"
   />
+
+  <rect
+    x="4"
+    y="4"
+    width="92"
+    height="92"
+    rx="24"
+    stroke="#B298FF"
+    stroke-opacity=".32"
+    stroke-width="1.5"
+  />
+
+  <!-- Ambient energy -->
+
+  <circle
+    cx="50"
+    cy="50"
+    r="46"
+    fill="url(#ambient)"
+  />
+
+  <!-- Electron orbit -->
 
   <ellipse
-    cx="32"
-    cy="32"
-    rx="26"
-    ry="11"
-    transform="rotate(-34 32 32)"
-    fill="none"
-    stroke="url(#nova)"
-    stroke-width="2.7"
+    cx="50"
+    cy="50"
+    rx="44"
+    ry="21"
+    transform="rotate(-32 50 50)"
+    stroke="url(#orbit)"
+    stroke-width="2.6"
+    opacity=".65"
   />
 
+  <!-- Custom S -->
+
   <path
-    d="M32 9
-       C34 23 39 29 53 32
-       C39 35 34 41 32 55
-       C29 41 24 35 11 32
-       C24 29 29 23 32 9Z"
-    fill="url(#nova)"
+    d="
+      M51 32
+      C46 26 34 25 28 30
+      C20 36 24 44 34 47
+      L42 49
+      C53 52 55 61 48 67
+      C41 73 29 70 23 64
+    "
+    stroke="url(#energy)"
+    stroke-width="7.5"
+    stroke-linecap="round"
+    stroke-linejoin="round"
+  />
+
+  <!-- Custom v -->
+
+  <path
+    d="
+      M54 44
+      L65 68
+      L77 44
+    "
+    stroke="url(#energy)"
+    stroke-width="7"
+    stroke-linecap="round"
+    stroke-linejoin="round"
+  />
+
+  <!-- Electron -->
+
+  <circle
+    cx="81"
+    cy="23"
+    r="8"
+    fill="#52E7FF"
+    opacity=".12"
   />
 
   <circle
-    cx="51"
-    cy="15"
-    r="3"
-    fill="#f5f8ff"
+    cx="81"
+    cy="23"
+    r="4"
+    fill="#73F0FF"
+  />
+
+  <!-- Secondary energy particle -->
+
+  <circle
+    cx="19"
+    cy="77"
+    r="2.5"
+    fill="#C3A9FF"
   />
 </svg>

@@ -38,39 +38,39 @@ const pageMetadata: Record<
   { title: string; description: string }
 > = {
   "/": {
-    title: "TaskNova — Your everyday digital workspace",
+    title: "Solvium — Your everyday digital workspace",
     description:
       "Discover free digital tools with local browser processing and optional productivity missions."
   },
   "/explore": {
-    title: "Explore Free Digital Tools — TaskNova",
+    title: "Explore Free Digital Tools — Solvium",
     description:
       "Find useful browser tools by category, name or the problem you need to solve."
   },
   "/missions": {
-    title: "Productivity Missions — TaskNova",
+    title: "Productivity Missions — Solvium",
     description:
       "Review local productivity challenges and your personal completion progress."
   },
   "/my-space": {
-    title: "My Space — TaskNova",
+    title: "My Space — Solvium",
     description:
       "Manage your favorite tools, recent activity and local preferences."
   },
   "/about": {
-    title: "About TaskNova",
+    title: "About Solvium",
     description:
-      "Learn about TaskNova's approach to useful digital workspaces and optional gamification."
+      "Learn about Solvium's approach to useful digital workspaces and optional gamification."
   },
   "/privacy": {
-    title: "Privacy — TaskNova",
+    title: "Privacy — Solvium",
     description:
-      "Understand how TaskNova handles browser processing, local progress and downloads."
+      "Understand how Solvium handles browser processing, local progress and downloads."
   },
   "/terms": {
-    title: "Usage Terms — TaskNova",
+    title: "Usage Terms — Solvium",
     description:
-      "Read the usage terms for TaskNova's browser utilities."
+      "Read the usage terms for Solvium's browser utilities."
   }
 };
 
@@ -84,16 +84,16 @@ function RouteMetadata() {
 
     const metadata = tool
       ? {
-          title: `${tool.name} — Free Browser Tool | TaskNova`,
+          title: `${tool.name} — Free Browser Tool | Solvium`,
           description: `${tool.description} ${tool.guide}`
         }
       : pageMetadata[pathname];
 
-    const title = metadata?.title ?? "Page not found — TaskNova";
+    const title = metadata?.title ?? "Page not found — Solvium";
 
     const description =
       metadata?.description ??
-      "Find available tools in the TaskNova explorer.";
+      "Find available tools in the Solvium explorer.";
 
     document.title = title;
 

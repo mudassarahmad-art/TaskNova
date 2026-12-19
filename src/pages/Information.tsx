@@ -3,12 +3,12 @@ import { Link } from "react-router-dom";
 export function About() {
   return (
     <article className="container page prose-page">
-      <div className="eyebrow">ABOUT TASKNOVA</div>
+      <div className="eyebrow">ABOUT SOLVIUM</div>
 
       <h1>Useful tools without unnecessary friction.</h1>
 
       <p>
-        TaskNova is a browser-based digital workspace designed
+        Solvium is a browser-based digital workspace designed
         to make everyday tasks easier to complete.
       </p>
 
@@ -54,7 +54,7 @@ export function Privacy() {
       <h2>Local browser storage</h2>
 
       <p>
-        TaskNova saves tool identifiers, favorites, completion
+        Solvium saves tool identifiers, favorites, completion
         counts, reward settings and activity dates using
         browser storage. It does not save the text you paste
         into the tools.
@@ -95,10 +95,10 @@ export function Terms() {
     <article className="container page prose-page">
       <div className="eyebrow">USAGE TERMS</div>
 
-      <h1>Use TaskNova responsibly.</h1>
+      <h1>Use Solvium responsibly.</h1>
 
       <p>
-        TaskNova provides browser-based utilities to assist
+        Solvium provides browser-based utilities to assist
         with everyday work.
       </p>
 

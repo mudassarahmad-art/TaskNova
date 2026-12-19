@@ -290,7 +290,7 @@ function WordCounter() {
 
   const report = input.trim()
     ? [
-        "TaskNova — Text Statistics",
+        "Solvium — Text Statistics",
         "",
         `Words: ${stats.words}`,
         `Characters: ${stats.characters}`,
@@ -313,7 +313,7 @@ function WordCounter() {
   return (
     <Workspace
       id="word-counter"
-      filename="tasknova-text-report.txt"
+      filename="solvium-text-report.txt"
       output={report}
       onReset={() => {
         setInput("");
@@ -413,7 +413,7 @@ function TextCleaner() {
   return (
     <Workspace
       id="text-cleaner"
-      filename="tasknova-cleaned-text.txt"
+      filename="solvium-cleaned-text.txt"
       output={output.trim() ? output : ""}
       onReset={() => {
         setInput("");
@@ -533,7 +533,7 @@ function JsonFormatter() {
   return (
     <Workspace
       id="json-formatter"
-      filename="tasknova-data.json"
+      filename="solvium-data.json"
       mime="application/json;charset=utf-8"
       output={result.valid ? result.output : ""}
       onReset={() => {
@@ -614,7 +614,7 @@ function JsonFormatter() {
           value={input}
           onChange={setInput}
           code
-          placeholder={'{"project":"TaskNova","active":true}'}
+          placeholder={'{"project":"Solvium","active":true}'}
         />
 
         <div className="editor-panel glass json-output">

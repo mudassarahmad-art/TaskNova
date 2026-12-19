@@ -267,7 +267,7 @@ export function MySpace() {
           className="button danger"
           onClick={() => {
             const confirmed = window.confirm(
-              "Clear all TaskNova workspace preferences and progress on this browser?"
+              "Clear all Solvium workspace preferences and progress on this browser?"
             );
 
             if (confirmed) reset();

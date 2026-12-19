@@ -18,7 +18,7 @@ export default function NovaOrbit() {
   const [active, setActive] = useState<string | null>(null);
 
   return (
-    <div className="orbit" aria-label="TaskNova universe">
+    <div className="orbit" aria-label="Solvium universe">
       <svg
         viewBox="0 0 480 480"
         className="orbit-lines"
