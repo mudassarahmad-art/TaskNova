@@ -91,7 +91,7 @@ export default function Home() {
                 type="search"
                 aria-label="Search Solvium tools"
                 value={query}
-                placeholder="What do you need to do?"
+                placeholder="What do you need to solve?"
                 onChange={event => setQuery(event.target.value)}
                 onKeyDown={event => {
                   if (event.key === "Escape") {

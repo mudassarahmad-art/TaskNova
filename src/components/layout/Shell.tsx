@@ -73,7 +73,7 @@ export default function Shell() {
             />
 
             <span>
-              Task<span className="brand-accent">Nova</span>
+              Sol<span className="brand-accent">vium</span>
             </span>
           </Link>
 

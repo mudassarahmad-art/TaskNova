@@ -38,7 +38,7 @@ const pageMetadata: Record<
   { title: string; description: string }
 > = {
   "/": {
-    title: "Solvium — Your everyday digital workspace",
+    title: "Solvium — Free Online Tools for Everyday Productivity",
     description:
       "Discover free digital tools with local browser processing and optional productivity missions."
   },

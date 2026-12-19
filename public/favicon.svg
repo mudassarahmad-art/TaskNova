@@ -4,33 +4,34 @@
   fill="none"
 >
   <defs>
+
     <linearGradient
-      id="base"
+      id="solvium-background"
       x1="5"
       y1="5"
       x2="95"
       y2="95"
       gradientUnits="userSpaceOnUse"
     >
-      <stop stop-color="#221D48"/>
+      <stop stop-color="#241E4C"/>
       <stop offset="1" stop-color="#090E22"/>
     </linearGradient>
 
     <linearGradient
-      id="energy"
+      id="solvium-energy"
       x1="15"
       y1="20"
       x2="85"
       y2="80"
       gradientUnits="userSpaceOnUse"
     >
-      <stop stop-color="#D8C7FF"/>
-      <stop offset=".45" stop-color="#A17BFF"/>
+      <stop stop-color="#E4D8FF"/>
+      <stop offset=".45" stop-color="#AA87FF"/>
       <stop offset="1" stop-color="#48E5FF"/>
     </linearGradient>
 
     <linearGradient
-      id="orbit"
+      id="solvium-orbit"
       x1="8"
       y1="82"
       x2="93"
@@ -42,13 +43,21 @@
       <stop offset="1" stop-color="#50E8FF"/>
     </linearGradient>
 
-    <radialGradient id="ambient">
-      <stop stop-color="#875BFF" stop-opacity=".25"/>
-      <stop offset="1" stop-color="#875BFF" stop-opacity="0"/>
+    <radialGradient id="solvium-ambient">
+      <stop
+        stop-color="#875BFF"
+        stop-opacity=".30"
+      />
+      <stop
+        offset="1"
+        stop-color="#875BFF"
+        stop-opacity="0"
+      />
     </radialGradient>
+
   </defs>
 
-  <!-- Element tile -->
+  <!-- Main element tile -->
 
   <rect
     x="3"
@@ -56,8 +65,10 @@
     width="94"
     height="94"
     rx="25"
-    fill="url(#base)"
+    fill="url(#solvium-background)"
   />
+
+  <!-- Glass border -->
 
   <rect
     x="4"
@@ -66,20 +77,20 @@
     height="92"
     rx="24"
     stroke="#B298FF"
-    stroke-opacity=".32"
+    stroke-opacity=".35"
     stroke-width="1.5"
   />
 
-  <!-- Ambient energy -->
+  <!-- Ambient light -->
 
   <circle
     cx="50"
     cy="50"
     r="46"
-    fill="url(#ambient)"
+    fill="url(#solvium-ambient)"
   />
 
-  <!-- Electron orbit -->
+  <!-- Orbital ring -->
 
   <ellipse
     cx="50"
@@ -87,29 +98,29 @@
     rx="44"
     ry="21"
     transform="rotate(-32 50 50)"
-    stroke="url(#orbit)"
+    stroke="url(#solvium-orbit)"
     stroke-width="2.6"
-    opacity=".65"
+    opacity=".7"
   />
 
-  <!-- Custom S -->
+  <!-- Custom S symbol -->
 
   <path
     d="
-      M51 32
-      C46 26 34 25 28 30
+      M50 32
+      C45 26 34 25 28 30
       C20 36 24 44 34 47
-      L42 49
-      C53 52 55 61 48 67
-      C41 73 29 70 23 64
+      L41 49
+      C52 52 54 61 47 67
+      C40 73 29 70 23 64
     "
-    stroke="url(#energy)"
+    stroke="url(#solvium-energy)"
     stroke-width="7.5"
     stroke-linecap="round"
     stroke-linejoin="round"
   />
 
-  <!-- Custom v -->
+  <!-- Custom V symbol -->
 
   <path
     d="
@@ -117,21 +128,23 @@
       L65 68
       L77 44
     "
-    stroke="url(#energy)"
+    stroke="url(#solvium-energy)"
     stroke-width="7"
     stroke-linecap="round"
     stroke-linejoin="round"
   />
 
-  <!-- Electron -->
+  <!-- Energy particle glow -->
 
   <circle
     cx="81"
     cy="23"
     r="8"
     fill="#52E7FF"
-    opacity=".12"
+    opacity=".14"
   />
+
+  <!-- Energy particle -->
 
   <circle
     cx="81"
@@ -140,7 +153,7 @@
     fill="#73F0FF"
   />
 
-  <!-- Secondary energy particle -->
+  <!-- Secondary particle -->
 
   <circle
     cx="19"
@@ -148,4 +161,5 @@
     r="2.5"
     fill="#C3A9FF"
   />
+
 </svg>
